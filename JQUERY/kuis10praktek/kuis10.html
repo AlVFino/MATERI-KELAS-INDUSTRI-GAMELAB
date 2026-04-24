@@ -1,0 +1,212 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        .container{
+            display: flex;
+            align-items: center;
+        }
+
+        .loading-icon{
+            display: none;
+            width: 50px;
+            height: 50px;
+        }
+
+        .img-container {
+            width: 300px;
+            height: 300px;
+            border: 1px solid black;
+            overflow: hidden;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+    <button>UPDATE IMAGE</button>
+    <span class="loading-icon">
+        <img src="https://c.tenor.com/I6kN-6X7nhAAAAAj/loading-buffering.gif" alt="gambar">
+    </span>
+            
+    </div>
+
+    <div class="img-container">
+        <img src="" class="dog-img" alt="">
+    </div>
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('button').click(function(){
+                $('.loading-icon').show();
+                $('button').attr('disabled', 'disabled');
+
+                $.ajax({
+                    url: 'https://dog.ceo/api/breeds/image/random',
+                    type: 'GET',
+                    success: function(response) {
+                        setTimeout(() => {
+                            $('.loading-icon').hide();
+                            $('button').removeAttr('disabled');
+                        }, 2000);
+                        
+                        $('img.dog-img').attr('src', response.message);
+                    },
+                });
+            })
+        });
+    </script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar AJAX | Gamelab Indonesia</title>
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"> 
+ 
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+ 
+    <style>
+ 
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+ 
+        body {
+            background-color: #F1F5F8;
+ 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+ 
+            margin: 0;
+            width: 100vw;
+            height: 100vh;
+        }
+ 
+        input {
+            border: 2px solid #C9D8E4;
+        }
+ 
+        button {
+            background-color: #FF7F11;
+            border: 0;
+            color: #fff;
+            cursor: pointer;
+        }
+ 
+        input, button {
+            border-radius: 5px;
+            font-size: 1.3rem;
+            padding: 8px;
+        }
+ 
+            .prediction-container {
+                display: none;    
+                margin-top: 25px;
+                text-align: center;
+            }
+                p {
+                    margin: 5px auto;
+                }
+ 
+                p.result {
+                    font-size: 1.5rem;
+                    font-weight: 600; 
+                }
+ 
+    </style>
+</head>
+<body>
+    
+    <div>
+        <input type="text" id="name" name="name" placeholder="Masukkan nama">
+        <button type="button">Prediksi</button>
+ 
+        <div class="prediction-container">
+            <p>Hasil prediksi :</p>
+            <p class="result"></p>
+        </div>
+    </div>
+ 
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('button').click(function(){
+                if($('input').val().length == 0){
+                    alert('Masukkan nama');
+                    return;
+                }
+                $.ajax({
+                    url : 'https://api.genderize.io/',
+                    type : 'GET',
+                    data: {
+                        name: $('#name').val()
+                    },
+                    success: function(res) {
+                    $('.prediction-container').show();
+
+                    if (res.gender == 'male') {
+                        $('.result').text('Laki-laki');
+                    } else {
+                        $('.result').text('Perempuan');
+                    }
+                }
+                })
+
+            })
+
+        })
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

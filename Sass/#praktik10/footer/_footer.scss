@@ -1,0 +1,9 @@
+footer ion-icon {
+    color: white; /* Mengubah warna ikon menjadi putih */
+    font-size: 1.5rem; /* Ukuran ikon (opsional) */
+    transition: color 0.3s ease; /* Efek transisi untuk hover */
+}
+
+footer ion-icon:hover {
+    color: #00f7ff; /* Warna ikon saat hover (opsional) */
+}

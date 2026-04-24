@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 300px;
+            margin: 0 auto;
+            padding: 20px;
+            border:  1px solid #ccc;
+        }
+        p::first-line{
+            color:blue;
+            text-transform: uppercase;
+        }
+        .container::before{
+            content: 'Before';
+            display: block;
+            color: deepskyblue;
+            font-weight: bold;
+        }
+
+        .container::after{
+            content: 'After';
+            display: block;
+            color: red;
+            font-weight: initial;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World</h1>
+        <p>Lorem ipsum</p>
+    </div>
+</body>
+</html>

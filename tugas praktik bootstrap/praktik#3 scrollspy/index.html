@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Warunge Mbak Dar</title>
+    <link rel="icon" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  </head>
+  <body>
+
+    <nav id="navbar-example2" class="navbar bg-secondary bg-gradient  px-3 mb-3 navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bolder" href="#">
+      Warung Mbak Dar
+    </a>
+
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse " id="navbarNav">
+      <ul class="navbar-nav ms-auto nav nav-pills ">
+        <li class="nav-item"><a class="nav-link active text-white fw-semibold" aria-current="page" href="#home">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#tentangKami">Tentang Kami</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#keunggulanKami">Keunggulan Kami</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+    </nav>
+
+  <div class="bg-white" data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example bg-light p-3 rounded-2" tabindex="0">
+  <div class="container-fluid ">
+      <!-- section home -->
+      <section id="home" class="bg-white row align-items-center mt-4 pt-4">
+        <div class="col-lg-6 col-md-12 order-md-1 order-2 image">
+          <img style="width: 100%;" src="img/home.png" alt="Gambar Warung Mbak Dar">
+        </div>
+        <div class="col-lg-6 col-md-12 order-md-2 order-1 text">
+          <h1 class="fs-1 fw-bold mb-4 mt-3">Selamat datang di Warung Mbak Dar!</h1>
+          <p class="fs-5 mb-3">Di Warung Mbak Dar, kami menawarkan berbagai hidangan lezat yang terbuat dari bahan-bahan berkualitas tinggi. Setiap masakan kami disiapkan dengan penuh perhatian dan cita rasa yang autentik. Kami percaya bahwa makan bukan hanya soal kenyang, tetapi juga soal menikmati setiap suapan yang penuh rasa.</p>
+          <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+        </div>
+      </section>   
+      <!-- end section home -->
+
+      <!-- setion tentang kami -->
+      <section id="tentangKami" class="row align-items-center mt-5 pt-5" style="background-color: #f8f4e3;">
+        <div class="col-lg-6 col-md-12 image">
+          <img style="width: 100%;" src="img/tentang.png" alt="Gambar Warung Mbak Dar">
+        </div>
+        <div class="col-lg-6 col-md-12 text mb-4">
+          <h1 class="fs-1 fw-bold mb-4 mt-3">Tentang Warung Mbak Dar</h1>
+          <p class="fs-5 mt-3">Warung Mbak Dar adalah tempat makan yang menyajikan hidangan berkualitas dengan rasa yang tak tertandingi. Berawal dari keinginan untuk memberikan pengalaman kuliner yang berbeda, kami memadukan bahan-bahan pilihan dengan resep tradisional yang telah teruji waktu. Setiap hidangan kami dibuat dengan cinta dan perhatian terhadap detail, menciptakan rasa yang autentik dan memanjakan lidah.</p>
+          <p class="fs-5">Dengan suasana yang nyaman dan pelayanan yang ramah, Warung Mbak Dar siap menjadi tempat favorit Anda untuk menikmati makan bersama keluarga, teman, atau rekan bisnis. Kami berjanji untuk selalu memberikan yang terbaik dan memberikan Anda rasa puas di setiap suapan.</p>
+        </div>
+      </section>
+       <!-- end section tentang kami -->
+
+       <!-- section menu -->
+       <section id="menu" class="py-4" style="background-color: #ffffff;">
+        <p class="fs-1 fw-bold text-center">Menu Kami</p>
+        <div class="container">
+          <div class="row justify-content-center gap-4 m-2">
+
+
+           <!-- Menu 1 -->
+            <div class="card menu col-lg-3 col-md-5 col-sm-6">
+              <img src="img/bakso.png" class="card-img-top img-fluid" alt="Bakso Spesial">
+              <div class="card-body">
+                <h5 class="card-title">Bakso Spesial</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Rp 35.000</h6>
+                <p class="card-text">Bakso dengan kuah gurih, daging yang empuk, dan pelengkap yang melimpah. Cocok untuk santapan hangat bersama keluarga!</p>
+                <div class="d-flex gap-2">
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalBakso">
+                    Detail
+                  </button>
+                  <!-- Modal untuk Bakso Spesial -->
+                  <div class="modal fade" id="modalBakso" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="staticBackdropLabel">Bakso Spesial</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <h6>Komposisi:</h6>
+                          <ul>
+                            <li>Daging sapi pilihan</li>
+                            <li>Mie kunir</li>
+                            <li>Tahu goreng</li>
+                            <li>Sayuran segar (seledri, daun bawang)</li>
+                            <li>Sambal pedas</li>
+                            <li>Kuah kaldu sapi gurih</li>
+                          </ul>
+                          <h6>Tingkat Kepedasan:</h6>
+                          <p>🍛 Pedas (Tingkat 3/5): Sambal khas dengan level kepedasan yang pas, cocok bagi penggemar pedas. Jika Anda ingin mengurangi tingkat kepedasan, bisa meminta sambal terpisah.</p>
+                          <h6>Ukuran Porsi:</h6>
+                          <p>Porsi sedang, cocok untuk satu orang. Tersedia juga porsi ekstra untuk yang ingin makan lebih banyak.</p>
+                          <h6>Informasi Tambahan:</h6>
+                          <p>Bakso ini menggunakan daging sapi segar, bebas dari bahan pengawet, dan diolah dengan resep turun-temurun. Nikmati dengan pelengkap tambahan seperti bakso tahu atau telur puyuh sesuai selera.</p>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Form Pemesanan -->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orderModal">🛒 Beli Sekarang</button>
+                  <!-- Modal Pemesanan -->
+                  <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h1 class="modal-title fs-5" id="orderModalLabel">Form Pemesanan</h1>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <form>
+                            <div class="mb-3">
+                              <label for="customer-name" class="col-form-label">Nama Pembeli:</label>
+                              <input type="text" class="form-control" id="customer-name" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="phone-number" class="col-form-label">Nomor Telepon:</label>
+                              <input type="tel" class="form-control" id="phone-number" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-quantity" class="col-form-label">Jumlah Pesanan:</label>
+                              <input type="number" class="form-control" id="order-quantity" min="1" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="spiciness-level" class="col-form-label">Tingkat Kepedasan:</label>
+                              <select class="form-select" id="spiciness-level">
+                                <option value="1">🌶️ 1 - Tidak Pedas</option>
+                                <option value="2">🌶️🌶️ 2 - Sedang</option>
+                                <option value="3">🌶️🌶️🌶️ 3 - Pedas</option>
+                                <option value="4">🌶️🌶️🌶️🌶️ 4 - Sangat Pedas</option>
+                                <option value="5">🌶️🌶️🌶️🌶️🌶️ 5 - Ekstrem!</option>
+                              </select>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-note" class="col-form-label">Catatan Pesanan (optional):</label>
+                              <textarea class="form-control" id="order-note"></textarea>
+                            </div>
+                          </form>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                          <button type="button" class="btn btn-primary" >Pesan Sekarang</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>                  
+                </div>
+              </div>
+            </div>
+
+  
+           <!-- Menu 2 -->
+            <div class="card menu col-lg-3 col-md-5 col-sm-6">
+              <img src="img/mieayam.png" class="card-img-top img-fluid" alt="Mie Ayam Lezat">
+              <div class="card-body">
+                <h5 class="card-title">Mie Ayam Lezat</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Rp 25.000</h6> <!-- Ganti harga -->
+                <p class="card-text">Mie ayam dengan daging ayam yang gurih dan bumbu yang kaya rasa. Penyajian yang sempurna untuk makan siang Anda.</p>
+                <div class="d-flex gap-2">
+
+                  <!-- Menu 2 detail-->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalMieAyam">
+                    Detail
+                  </button>
+                  <!-- Modal untuk Mie Ayam Lezat -->
+                  <div class="modal fade" id="modalMieAyam" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="staticBackdropLabel">Mie Ayam Lezat</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <h6>Komposisi:</h6>
+                          <ul>
+                            <li>Mie kunir kenyal</li>
+                            <li>Daging ayam pilihan</li>
+                            <li>Saos kecap manis</li>
+                            <li>Sayuran segar (selada, kol)</li>
+                            <li>Bakso sapi</li>
+                          </ul>
+                          <h6>Tingkat Kepedasan:</h6>
+                          <p>🍛 Sedang (Tingkat 2/5): Saos sambal yang pas untuk lidah Indonesia. Bisa minta sambal terpisah untuk mengatur tingkat kepedasan.</p>
+                          <h6>Ukuran Porsi:</h6>
+                          <p>Porsi standar yang cukup untuk satu orang. Tersedia juga porsi besar untuk peminat makan lebih banyak.</p>
+                          <h6>Informasi Tambahan:</h6>
+                          <p>Mie Ayam Lezat menggunakan bahan-bahan segar dan diolah dengan resep warisan keluarga. Nikmati dengan sambal pedas atau pilihan kuah ayam kaldu yang gurih.</p>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <!-- Beli -->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orderModalMieAyam">🛒 Beli Sekarang</button>
+
+                  <!-- Modal Pemesanan untuk Mie Ayam -->
+                  <div class="modal fade" id="orderModalMieAyam" tabindex="-1" aria-labelledby="orderModalMieAyamLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h1 class="modal-title fs-5" id="orderModalMieAyamLabel">Form Pemesanan</h1>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <form>
+                            <div class="mb-3">
+                              <label for="customer-name-mie" class="col-form-label">Nama Pembeli:</label>
+                              <input type="text" class="form-control" id="customer-name-mie" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="phone-number-mie" class="col-form-label">Nomor Telepon:</label>
+                              <input type="tel" class="form-control" id="phone-number-mie" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-quantity-mie" class="col-form-label">Jumlah Pesanan:</label>
+                              <input type="number" class="form-control" id="order-quantity-mie" min="1" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="spiciness-level-mie" class="col-form-label">Tingkat Kepedasan:</label>
+                              <select class="form-select" id="spiciness-level-mie">
+                                <option value="1">🌶️ 1 - Tidak Pedas</option>
+                                <option value="2">🌶️🌶️ 2 - Sedang</option>
+                                <option value="3">🌶️🌶️🌶️ 3 - Pedas</option>
+                                <option value="4">🌶️🌶️🌶️🌶️ 4 - Sangat Pedas</option>
+                                <option value="5">🌶️🌶️🌶️🌶️🌶️ 5 - Ekstrem!</option>
+                              </select>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-note-mie" class="col-form-label">Catatan Pesanan (optional):</label>
+                              <textarea class="form-control" id="order-note-mie"></textarea>
+                            </div>
+                          </form>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                          <button type="button" class="btn btn-primary">Pesan Sekarang</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            
+      
+            <!-- Menu 3 -->
+            <div class="card menu col-lg-3 col-md-5 col-sm-6">
+              <img src="img/nasgor.png" class="card-img-top img-fluid" alt="Nasi Goreng Spesial">
+              <div class="card-body">
+                <h5 class="card-title">Nasi Goreng Spesial</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Rp 30.000</h6> <!-- Ganti harga -->
+                <p class="card-text">Nasi goreng dengan bumbu khas yang menggugah selera. Cocok dinikmati kapan saja, baik sebagai sarapan, makan siang, atau makan malam.</p>
+                <div class="d-flex gap-2">
+                  <!-- Menu 3 detail -->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalNasiGoreng">
+                    Detail
+                  </button>
+                  <!-- Modal untuk Nasi Goreng Spesial -->
+                  <div class="modal fade" id="modalNasiGoreng" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="staticBackdropLabel">Nasi Goreng Spesial</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <h6>Komposisi:</h6>
+                          <ul>
+                            <li>Nasi putih yang dimasak dengan bumbu rahasia</li>
+                            <li>Telur orak-arik</li>
+                            <li>Ayam suwir</li>
+                            <li>Sayuran segar (wortel, kacang polong)</li>
+                            <li>Kerupuk dan acar</li>
+                          </ul>
+                          <h6>Tingkat Kepedasan:</h6>
+                          <p>🍛 Mild (Tingkat 1/5): Nikmati nasi goreng dengan rasa bumbu yang kaya dan tidak terlalu pedas. Bisa request sambal tambahan jika suka pedas.</p>
+                          <h6>Ukuran Porsi:</h6>
+                          <p>Porsi besar yang cocok untuk makan siang atau malam. Tersedia pilihan untuk porsi lebih kecil.</p>
+                          <h6>Informasi Tambahan:</h6>
+                          <p>Nasi Goreng Spesial kami menggunakan bahan-bahan segar yang dipilih dengan cermat, dengan bumbu yang pas untuk menciptakan cita rasa yang unik dan lezat.</p>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <!-- Beli -->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orderModalNasgor">🛒 Beli Sekarang</button>
+
+                  <!-- Modal Pemesanan untuk Nasi Goreng -->
+                  <div class="modal fade" id="orderModalNasgor" tabindex="-1" aria-labelledby="orderModalNasgorLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h1 class="modal-title fs-5" id="orderModalNasgorLabel">Form Pemesanan</h1>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <form>
+                            <div class="mb-3">
+                              <label for="customer-name-nasgor" class="col-form-label">Nama Pembeli:</label>
+                              <input type="text" class="form-control" id="customer-name-nasgor" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="phone-number-nasgor" class="col-form-label">Nomor Telepon:</label>
+                              <input type="tel" class="form-control" id="phone-number-nasgor" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-quantity-nasgor" class="col-form-label">Jumlah Pesanan:</label>
+                              <input type="number" class="form-control" id="order-quantity-nasgor" min="1" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="spiciness-level-nasgor" class="col-form-label">Tingkat Kepedasan:</label>
+                              <select class="form-select" id="spiciness-level-nasgor">
+                                <option value="1">🌶️ 1 - Tidak Pedas</option>
+                                <option value="2">🌶️🌶️ 2 - Sedang</option>
+                                <option value="3">🌶️🌶️🌶️ 3 - Pedas</option>
+                                <option value="4">🌶️🌶️🌶️🌶️ 4 - Sangat Pedas</option>
+                                <option value="5">🌶️🌶️🌶️🌶️🌶️ 5 - Ekstrem!</option>
+                              </select>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-note-nasgor" class="col-form-label">Catatan Pesanan (optional):</label>
+                              <textarea class="form-control" id="order-note-nasgor"></textarea>
+                            </div>
+                          </form>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                          <button type="button" class="btn btn-primary">Pesan Sekarang</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+      
+            <!-- Menu 4 -->
+            <div class="card menu col-lg-3 col-md-5 col-sm-6">
+              <img src="img/coklat.png" class="card-img-top img-fluid" alt="Minuman Coklat Hangat">
+              <div class="card-body">
+                <h5 class="card-title">Minuman Coklat</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Rp 20.000</h6> <!-- Ganti harga -->
+                <p class="card-text">Minuman coklat hangat yang manis dan creamy, cocok untuk menemani waktu santai Anda.</p>
+                <div class="d-flex gap-2">
+                  <!-- Menu 4 detail-->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalCoklat">
+                    Detail
+                  </button>
+                  <!-- Modal untuk Minuman Coklat -->
+                  <div class="modal fade" id="modalCoklat" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="staticBackdropLabel">Minuman Coklat Hangat</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <h6>Komposisi:</h6>
+                          <ul>
+                            <li>Coklat premium</li>
+                            <li>Susu segar</li>
+                            <li>Gula pasir</li>
+                            <li>Serbuk kakao</li>
+                          </ul>
+                          <h6>Ukuran Porsi:</h6>
+                          <p>Porsi sedang yang pas untuk menikmati waktu santai.</p>
+                          <h6>Informasi Tambahan:</h6>
+                          <p>Minuman coklat hangat kami terbuat dari bahan berkualitas, cocok untuk menikmati hari yang dingin atau hanya untuk memanjakan diri dengan rasa manis dan creamy.</p>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <!-- Beli -->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orderModalCoklat">🛒 Beli Sekarang</button>
+
+                  <!-- Modal Pemesanan untuk Minuman Coklat -->
+                  <div class="modal fade" id="orderModalCoklat" tabindex="-1" aria-labelledby="orderModalCoklatLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h1 class="modal-title fs-5" id="orderModalCoklatLabel">Form Pemesanan</h1>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <form>
+                            <div class="mb-3">
+                              <label for="customer-name-coklat" class="col-form-label">Nama Pembeli:</label>
+                              <input type="text" class="form-control" id="customer-name-coklat" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="phone-number-coklat" class="col-form-label">Nomor Telepon:</label>
+                              <input type="tel" class="form-control" id="phone-number-coklat" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-quantity-coklat" class="col-form-label">Jumlah Pesanan:</label>
+                              <input type="number" class="form-control" id="order-quantity-coklat" min="1" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="flavor-coklat" class="col-form-label">Pilih Rasa:</label>
+                              <select class="form-select" id="flavor-coklat">
+                                <option value="none">Tanpa Rasa</option>
+                                <option value="vanilla">Vanila</option>
+                                <option value="mint">Mint</option>
+                                <option value="hazelnut">Hazelnut</option>
+                              </select>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-note-coklat" class="col-form-label">Catatan Pesanan (optional):</label>
+                              <textarea class="form-control" id="order-note-coklat"></textarea>
+                            </div>
+                          </form>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                          <button type="button" class="btn btn-primary">Pesan Sekarang</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+      
+            <!-- Menu 5 -->
+            <div class="card menu col-lg-3 col-md-5 col-sm-6">
+              <img src="img/lemontea.png" class="card-img-top img-fluid" alt="Lemon Tea Segar">
+              <div class="card-body">
+                <h5 class="card-title">Lemon Tea Segar</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Rp 15.000</h6> <!-- Ganti harga -->
+                <p class="card-text">Teh lemon segar yang dibuat dari daun teh premium dan perasan lemon asli. Minuman ini kaya akan vitamin C, yang baik untuk menjaga daya tahan tubuh. Pilihan sempurna untuk menikmati momen bersama keluarga atau teman.</p>
+                <div class="d-flex gap-2">
+                  <!-- Menu 5 detail-->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalLemonTea">
+                    Detail
+                  </button>
+                  <!-- Modal untuk Lemon Tea Segar -->
+                  <div class="modal fade" id="modalLemonTea" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="staticBackdropLabel">Lemon Tea Segar</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <h6>Komposisi:</h6>
+                          <ul>
+                            <li>Daun teh premium</li>
+                            <li>Perasan lemon segar</li>
+                            <li>Madu alami</li>
+                          </ul>
+                          <h6>Ukuran Porsi:</h6>
+                          <p>Porsi sedang yang menyegarkan, cocok dinikmati kapan saja.</p>
+                          <h6>Informasi Tambahan:</h6>
+                          <p>Lemon Tea Segar kami adalah minuman yang kaya akan vitamin C, memberikan manfaat untuk tubuh sambil menikmati rasa teh yang lembut dan segar.</p>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <!-- Beli -->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orderModalLemontea">🛒 Beli Sekarang</button>
+
+                  <!-- Modal Pemesanan untuk Lemon Tea -->
+                  <div class="modal fade" id="orderModalLemontea" tabindex="-1" aria-labelledby="orderModalLemonteaLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h1 class="modal-title fs-5" id="orderModalLemonteaLabel">Form Pemesanan</h1>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <form>
+                            <div class="mb-3">
+                              <label for="customer-name-lemontea" class="col-form-label">Nama Pembeli:</label>
+                              <input type="text" class="form-control" id="customer-name-lemontea" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="phone-number-lemontea" class="col-form-label">Nomor Telepon:</label>
+                              <input type="tel" class="form-control" id="phone-number-lemontea" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-quantity-lemontea" class="col-form-label">Jumlah Pesanan:</label>
+                              <input type="number" class="form-control" id="order-quantity-lemontea" min="1" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="sweetness-lemontea" class="col-form-label">Tingkat Manis:</label>
+                              <select class="form-select" id="sweetness-lemontea">
+                                <option value="normal">Normal</option>
+                                <option value="less">Kurang Manis</option>
+                                <option value="extra">Extra Manis</option>
+                              </select>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-note-lemontea" class="col-form-label">Catatan Pesanan (optional):</label>
+                              <textarea class="form-control" id="order-note-lemontea"></textarea>
+                            </div>
+                          </form>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                          <button type="button" class="btn btn-primary">Pesan Sekarang</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+      
+            <!-- Menu 6 -->
+            <div class="card menu col-lg-3 col-md-5 col-sm-6">
+              <img src="img/sirup.png" class="card-img-top img-fluid" alt="Sirup Segar">
+              <div class="card-body">
+                <h5 class="card-title">Sirup Manis</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Rp 12.000</h6> <!-- Ganti harga -->
+                <p class="card-text">Sirup manis dengan pilihan rasa buah yang segar. Pilihan sempurna untuk menambah kesegaran dalam setiap hidangan.</p>
+                <div class="d-flex gap-2">
+                 <!-- Menu 6 detail-->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalSirup">
+                    Detail
+                  </button>
+                  <!-- Modal untuk Sirup Manis -->
+                  <div class="modal fade" id="modalSirup" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="staticBackdropLabel">Sirup Manis</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <h6>Komposisi:</h6>
+                          <ul>
+                            <li>Sirup manis rasa buah alami</li>
+                            <li>Air es</li>
+                          </ul>
+                          <h6>Ukuran Porsi:</h6>
+                          <p>Porsi sedang yang pas untuk dinikmati pada waktu senggang.</p>
+                          <h6>Informasi Tambahan:</h6>
+                          <p>Sirup Manis adalah pilihan minuman yang ringan dan menyegarkan, cocok untuk menghilangkan dahaga dengan rasa buah alami.</p>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <!-- Beli -->
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orderModalSirup">🛒 Beli Sekarang</button>
+
+                  <!-- Modal Pemesanan untuk Sirup -->
+                  <div class="modal fade" id="orderModalSirup" tabindex="-1" aria-labelledby="orderModalSirupLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h1 class="modal-title fs-5" id="orderModalSirupLabel">Form Pemesanan</h1>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                          <form>
+                            <div class="mb-3">
+                              <label for="customer-name-sirup" class="col-form-label">Nama Pembeli:</label>
+                              <input type="text" class="form-control" id="customer-name-sirup" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="phone-number-sirup" class="col-form-label">Nomor Telepon:</label>
+                              <input type="tel" class="form-control" id="phone-number-sirup" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-quantity-sirup" class="col-form-label">Jumlah Pesanan:</label>
+                              <input type="number" class="form-control" id="order-quantity-sirup" min="1" required>
+                            </div>
+                            <div class="mb-3">
+                              <label for="sirup-flavor" class="col-form-label">Pilih Rasa:</label>
+                              <select class="form-select" id="sirup-flavor">
+                                <option value="strawberry">Strawberry</option>
+                                <option value="orange">Jeruk</option>
+                                <option value="apple">Apel</option>
+                                <option value="melon">Melon</option>
+                              </select>
+                            </div>
+                            <div class="mb-3">
+                              <label for="order-note-sirup" class="col-form-label">Catatan Pesanan (optional):</label>
+                              <textarea class="form-control" id="order-note-sirup"></textarea>
+                            </div>
+                          </form>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                          <button type="button" class="btn btn-primary">Pesan Sekarang</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </section>
+       <!-- end section menu -->
+
+       <!-- section keunggulan kami -->
+       <section id="keunggulanKami" class="row align-items-center p-2" style="background-color: #d8f3dc;">
+        
+        <div class="col-lg-6 col-md-12 image">
+          <img style="width: 100%;" src="img/faq.png" alt="Keunggulan Warung Mbak Dar">
+        </div>
+        <div class="accordion accordion-flush col-lg-6 col-md-12 mb-3" id="accordionFlushExample">
+          <h1 class="fw-bold mb-3">Keunggulan Warung Mbak Dar</h1>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                Keunggulan #1: Bahan Berkualitas
+              </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Kami hanya menggunakan bahan-bahan berkualitas tinggi yang dipilih dengan cermat untuk memastikan rasa yang lezat dan cita rasa yang autentik di setiap hidangan kami.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                Keunggulan #2: Masakan Tradisional
+              </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Setiap hidangan disiapkan dengan resep tradisional yang sudah teruji waktu, memberikan pengalaman kuliner yang otentik dan penuh kenangan.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                Keunggulan #3: Suasana Nyaman
+              </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Warung Mbak Dar menghadirkan suasana yang nyaman dan ramah, menjadikannya tempat yang sempurna untuk bersantap bersama keluarga, teman, atau rekan bisnis.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                Keunggulan #4: Pelayanan Ramah
+              </button>
+            </h2>
+            <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Kami selalu berusaha memberikan pelayanan yang ramah dan cepat, memastikan pengalaman makan Anda selalu menyenangkan setiap saat.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+                Keunggulan #5: Variasi Menu
+              </button>
+            </h2>
+            <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Kami menawarkan berbagai macam menu mulai dari hidangan berat, ringan, hingga minuman segar, memastikan ada pilihan untuk setiap selera.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+       <!-- end section keunggulan kami -->
+        </div>
+
+       <!-- section kontak -->
+       <section id="kontak" class="pt-5" style="background-color: #343a40; color: #ffffff;">
+        <div class="container">
+          <footer class="py-5">
+            <div class="row">
+              <div class="col-6 col-md-2 mb-3">
+                <h5>Informasi Kami</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#home" class="nav-link p-0" style="color: #ffffff;">Beranda</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Fitur</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Harga</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">FAQ</a></li>
+                  <li class="nav-item mb-2"><a href="#tentangKami" class="nav-link p-0" style="color: #ffffff;">Tentang Kami</a></li>
+                </ul>
+              </div>
+      
+              <div class="col-6 col-md-2 mb-3">
+                <h5>Layanan Kami</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Pesanan Online</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Pemesanan Catering</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Delivery</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Pengembalian</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Kontak Kami</a></li>
+                </ul>
+              </div>
+      
+              <div class="col-6 col-md-2 mb-3">
+                <h5>Temukan Kami</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Lokasi</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Jam Buka</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Karir</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Blog</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0" style="color: #ffffff;">Media Sosial</a></li>
+                </ul>
+              </div>
+      
+              <div class="col-md-5 offset-md-1 mb-3">
+                <form>
+                  <h5>Berlangganan Di Warung Kami</h5>
+                  <p>Dapatkan informasi terbaru dan penawaran menarik langsung ke email Anda.</p>
+                  <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                    <label for="newsletter1" class="visually-hidden">Alamat Email</label>
+                    <input id="newsletter1" type="email" class="form-control" placeholder="Alamat Email">
+                    <button class="btn btn-primary" type="button">Berlangganan</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+      
+            <div class="d-flex flex-column  align-items-center justify-content-center border-top" style="border-color: #ffffff;">
+              <p class="mt-3">ikuti Kami Di :</p>
+              <ul class="list-unstyled d-flex gap-3">
+                <li><a href=""><ion-icon class="text-white fs-3" name="logo-whatsapp"></ion-icon></a></li>
+                <li><a href=""><ion-icon class="text-white fs-3" name="logo-instagram"></ion-icon></a></li>
+                <li><a href=""><ion-icon class="text-white fs-3" name="logo-twitter"></ion-icon></a></li>
+                <li><a href=""><ion-icon class="text-white fs-3" name="logo-facebook"></ion-icon></a></li>
+              </ul>
+              <p class="mt-1">&copy; 2024 Warung Mbak Dar. Semua hak cipta dilindungi.</p>
+            </div>
+          </footer>
+        </div>
+      </section>
+       <!-- end section kontak -->  
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+
+
+<!-- link ionicons -->
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  </body>
+</html>

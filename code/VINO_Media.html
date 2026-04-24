@@ -1,0 +1,49 @@
+<!-- membuat media vidio dan canvas font sebagai judul -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <canvas id="myCanvas" width="700" height="100" ></canvas>
+    <table>
+        <tr>
+            <td>
+                <iframe width="690" height="315" src="https://www.youtube.com/embed/BbvNS4owzMo?si=03YiEj92VuDXiem1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </td>
+            <tr>
+                <td>
+                    <p>#Trik dan Tips Membangun Personal Branding yang kuat sebelum memasuki Dunia Kerja</p>
+                </td>  
+            </tr> 
+            <tr>
+                <td>
+                    <iframe width="690" height="315" src="https://www.youtube.com/embed/XKzvojOfj18?si=DxJByioutoUOaWxH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </td>
+            </tr> 
+            <tr>
+                <td>
+                    <p>#Tips Sukses Membangun Bisnis Digital Dengan Memanfaatkan Media Sosial</p>
+                </td>
+            </tr>
+            </tr>
+    </table>
+    <script>
+        var canvas = document.getElementById("myCanvas"); var ctx = canvas.getContext("2d");
+        // Buat gradasi
+        var gradient = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+        gradient.addColorStop(0, "#1D976C"); // Hijau
+        gradient.addColorStop(1, "#93F9B9"); // Biru Muda
+
+        // Isi latar belakang dengan gradasi
+        ctx.fillStyle = gradient;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        
+        ctx.fillStyle = "white";
+        ctx.font = " bold 30px Arial";
+        ctx.fillText("Rizki Alifvino", 240, 60);
+        </script>
+</body>
+</html>

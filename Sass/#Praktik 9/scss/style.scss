@@ -1,0 +1,113 @@
+$colors: (
+    "danger": #dc3545,
+    "warning" : #ffc107,
+    "dark" : #343a40,
+    "light" : #f8f9fa
+);
+
+$danger-color: map-get($colors, "danger");
+$warning-color: map-get($colors, "warning");
+$dark-color: map-get($colors, "dark");
+$light-color: map-get($colors, "light");
+
+$primary-danger: lighten($danger-color, 10%);
+$warning-color: lighten($warning-color, 10%);
+$dark-color: lighten($dark-color, 10%);
+
+$padding: 10px;
+$paddingMul: 1.5;
+$paddingResult: $padding * $paddingMul;
+
+$durations: (fast: 0.5s, normal: 1s, slow: 2s);
+
+@each $speed, $time in $durations {
+  .fade-#{$speed} {
+    animation: fade-in $time ease-in-out;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+body {
+  background-color: $light-color;
+}
+
+#Semangat {
+  margin-top: 58px;
+}
+
+
+.card {
+  padding: $paddingResult;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+
+.ratio {
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+
+footer {
+  color: $light-color;
+
+  h5 {
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  a {
+    color: lighten($light-color, 20%);
+    &:hover {
+      color: lighten($danger-color, 20%);
+    }
+  }
+}
+
+
+input,
+textarea {
+  border: 2px solid $danger-color;
+  padding: $paddingResult;
+
+  &:focus {
+    border-color: $primary-danger;
+    outline: none;
+  }
+}
+
+button {
+  background-color: $danger-color;
+  border: none;
+  color: $light-color;
+  padding: $paddingResult 15px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $primary-danger;
+  }
+}
+
+.text-dekrip {
+  p {
+    font-size: 1rem;
+    color: darken($dark-color, 10%);
+  }
+  h3 {
+    font-size: 1.5rem;
+    color: $danger-color;
+  }
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>film Vn0</title>
+    <style>
+        html {
+             scroll-behavior: smooth;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            margin: 0 auto;
+        }
+        #navbar{
+            display: flex;
+            align-items: center;
+            padding: 14px;
+            justify-content: space-between;
+            background-color: #2C2C2C;
+            color: #E0E0E0;   
+            box-shadow: 0 4px 8px rgba(255, 255, 255, 0.3);   
+        }
+        .nav{
+            display: flex;
+            list-style-type: none;
+            gap: 2em;
+        }
+        .nav li{
+            display: inline;    
+        }
+        .nav li .judul{
+            font-size: 24px;
+            cursor: pointer;
+            color:#FFFFFF  ;
+        }
+        .nav li a{
+            text-decoration: none;
+            color: #E0E0E0;
+            font-size: 20px;
+        } 
+        .nav li a:hover{
+            color: #800000;
+        }
+        .search{
+            gap: 1em;
+            display: flex;
+        }
+        .search input[type="text"]{
+            border: 2px solid #E0E0E0;
+            border-radius: 5px;
+            font-size: 15px;
+            padding: 5px;
+        }
+        .search input[type="button"]{
+            box-shadow: 1px 1px 1px 1px #e0e0e073;
+            border-radius: 5px;
+            font-size: 15px;
+            padding: 5px;
+            background: #800000;
+            color: #FFFFFF;
+            letter-spacing: 0.1em;
+        }
+        .search input[type="button"]:hover{
+            background: #800000ad;
+        }
+
+        #Home{
+            background: url("https://resizing.flixster.com/nP7E9uDCBQ6sHcIuGfO0Hb8107Q=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17965575_v_h8_ad.jpg");
+            background-size: cover;
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #film{
+            background: linear-gradient(to bottom, #000000, #4B4B4B);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            color: white;
+            
+        }
+        #film .jdl{
+            width: 100%;
+            text-align: center;
+            font-size: 50px;
+            margin: 20px;
+            cursor: pointer;
+        }
+        #film .menu{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5em;
+        }
+        #film .menu .filmm iframe{
+            border:3px solid white;  
+            border-radius: 5px; 
+        }
+        #film .menu .filmm p{
+            font-size: 20px;
+            cursor: pointer;
+            background-color: #616161ad;
+            padding: 5px;
+            border-radius: 3px;
+            box-shadow: 1px 1px 1px 1px #ffffff89;
+        }
+        footer{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background-color: #2C2C2C;
+            color: #FFFFFF;
+            font-size: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="navbar">
+            <ul class="nav">
+                <li><p class="judul">Film Vn0</p></li>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#film">Film</a></li>
+            </ul>
+            <span class="search">
+                <input type="text" placeholder=" search">
+                <input type="button" value="Daftar/Login">
+            </span>
+        </div>
+
+        <div id="Home">
+        </div>
+
+        <div id="film">
+            <h1 class="jdl"> Welcome to the Cinematic Universe!</h1>
+         <div class="menu">
+            <div class="filmm">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/joM-AFmK3KQ?si=eFwCuwPETdcsrocA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>Anak Muda Palsu</p>
+            </div>
+            <div class="filmm">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/NNFRH_NJBDQ?si=_Ful0qit8ckKGZEz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>Bangkitya Mayit</p>
+            </div>
+            <div class="filmm">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/rGsXo6cjKyE?si=e08hRqT6yv9tyILO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>Hause Of Death</p>
+            </div>
+            <div class="filmm">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/L7F4-M79iio?si=bhTh2JR3eeBN3dcB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>Security Ugal-ugalan</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2023 Film Vn0. All rights reserved.</p>
+        </footer>
+
+    </div>
+</body>
+</html>

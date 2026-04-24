@@ -1,0 +1,178 @@
+// ukuran font
+$judulMenu : 22px;
+$judulSubmenu : 16px;
+$desmenu : 18px;
+
+// font family
+$fontSubtitle: 'Open Sans', sans-serif;
+$fontText: 'Lora', serif ;
+$fontButton: 'Montserrat', sans-serif ;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+
+    $colorsubtitle: #fd7e14 !global;
+    $fontweight : 500 !global;
+    $weihtButton : 600 !global;
+    
+    h1{
+        $font-family: 'Roboto', sans-serif !global;
+        font-family: $font-family;
+        font-size: 33px;
+        font-weight: 500;
+    }
+
+    #menu1{
+        .card{
+            img {
+                transition: transform 0.3s ease; 
+            }
+            
+            img:hover {
+                transform: scale(1.03);
+            }
+            
+          .card-body{
+            .card-title{
+                font-size: $judulMenu;
+                font-family: $font-family;
+                font-weight: $fontweight;
+            }
+            .card-subtitle{
+                font-size: $judulSubmenu;   
+                font-family: $fontSubtitle;
+                color: $colorsubtitle;
+            }
+            .card-text{
+                font-size: $desmenu;
+                font-family: $fontText;
+            }
+          }  
+          .card-footer{
+            .btn{
+                font-size: $desmenu;
+                font-weight: $weihtButton;
+                font-family: $fontButton;
+            }
+          }
+        }
+    }
+    
+    #menu2{
+        .card{
+            img {
+                transition: transform 0.3s ease; 
+            }
+            
+            img:hover {
+                transform: scale(1.03);
+            }
+        
+            .card-body{
+              .card-title{
+                  font-size: $judulMenu;
+                  font-family: $font-family;
+                  font-weight: $fontweight;
+              }
+              .card-subtitle{
+                  font-size: $judulSubmenu;
+                  font-family: $fontSubtitle;
+                  color: $colorsubtitle;
+              }
+              .card-text{
+                  font-size: $desmenu;
+                  font-family: $fontText;
+              }
+            }  
+            .card-footer{
+                .btn{
+                    font-size: $desmenu;
+                    font-weight: $weihtButton;
+                    font-family: $fontButton;
+                }
+          }
+        }
+    }
+
+    #menu3{
+        .card{
+            img {
+                transition: transform 0.3s ease; 
+            }
+            
+            img:hover {
+                transform: scale(1.03);
+            }
+            .card-body{
+              .card-title{
+                  font-size: $judulMenu;
+                  font-family: $font-family;
+                  font-weight: $fontweight;
+              }
+              .card-subtitle{
+                  font-size: $judulSubmenu;
+                  font-family: $fontSubtitle;
+                  color: $colorsubtitle;
+              }
+              .card-text{
+                  font-size: $desmenu;
+                  font-family: $fontText;
+              }
+            }  
+            .card-footer{
+                .btn{
+                    font-size: $desmenu;
+                    font-weight: $weihtButton;
+                    font-family: $fontButton;
+                }
+          }
+    }
+    }
+
+    #menu4{
+        .card{
+            img {
+                transition: transform 0.3s ease; 
+            }
+            
+            img:hover {
+                transform: scale(1.03);
+            }
+        
+            .card-body{
+              .card-title{
+                  font-size: $judulMenu;
+                  font-family: $font-family;
+                  font-weight: $fontweight;
+              }
+              .card-subtitle{
+                  font-size: $judulSubmenu;
+                  font-family: $fontSubtitle;
+                  color: $colorsubtitle;
+              }
+              .card-text{
+                  font-size: $desmenu;
+                  font-family: $fontText;
+              }
+            } 
+            .card-footer{
+                .btn{
+                    font-size: $desmenu;
+                    font-weight: $weihtButton;
+                    font-family: $fontButton;
+                }
+          }
+    }
+}
+
+
+}

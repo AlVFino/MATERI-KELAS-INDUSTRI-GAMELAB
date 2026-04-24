@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning CSS</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            padding: 0;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .navbar {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            position: fixed;
+            align-items: center;
+            background-color: #ffffff;
+            color: #000000;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.336);
+            padding: 15px 40px;
+        }
+
+        .navbar p {
+            font-size: 24px;
+            font-weight: 600;
+        }
+        .navbar p span {
+            color: #ebac23;
+        }
+
+        .nav {
+            display: flex;
+            list-style-type: none;
+            gap: 2em;
+        }
+
+        .nav li {
+            display: inline;
+        }
+
+        .nav li a {
+            text-decoration: none;
+            color: #000000;
+            font-size: 18px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            letter-spacing: 0.1em;
+        }
+
+        .nav li a:hover {
+            color: #ffa837;
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 100px 40px;
+            text-align: center;
+            color: #333;
+        }
+
+        .Home {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #E0FFFF;
+        }
+
+        .about {
+            background-color: #F0F8FF;
+        }
+
+        .skil {
+            background-color: #FAFAD2;
+        }
+
+        .education {
+            background-color: #E6E6FA;
+        }
+
+        .contact {
+            background-color: #FFF0F5;
+            padding-bottom: 80px;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+            color: #2C2C2C;
+        }
+
+        .skil ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .skil li {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .contact ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .contact li {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- navbar -->
+        <div class="navbar">
+            <p><span>AlF</span>Vino</p>
+            <ul class="nav">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Skil">Skill</a></li>
+                <li><a href="#Education">Education</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+        <!-- end navbar -->
+
+        <!-- Home section -->
+        <section id="Home" class="Home">
+            <h1>Selamat Datang di Portofolio Saya</h1>
+            <p>Halo! Saya Vino, seorang pengembang web yang bersemangat menciptakan situs web yang berdampak. Gulir ke bawah untuk mengetahui lebih lanjut tentang keterampilan, pendidikan, dan cara menghubungi saya!</p>        
+        </section>
+        <!-- end Home section -->
+
+        <!-- About section -->
+        <section id="About" class="about">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah pengembang web yang antusias, fokus pada pembuatan aplikasi web yang dapat diandalkan dan ramah pengguna. Dengan pengalaman dalam HTML, CSS, JavaScript, dan framework front-end lainnya, saya senang mengubah ide menjadi kenyataan melalui kode.</p>        
+        </section>
+        <!-- end about -->
+
+        <!-- Skill section -->
+        <section id="Skil" class="skil">
+            <h2>Keterampilan</h2>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript</li>
+                <li>PHP & MySQL</li>
+                <li>Bootstrap & Sass</li>
+            </ul>
+        </section>
+        <!-- end skill section -->
+
+        <!-- Education section -->
+        <section id="Education" class="education"> 
+            <h2>Pendidikan</h2>
+            <p>SISWA SMK NEGERI 4 BOJONEGORO</p>
+        </section>
+        <!-- end education section -->
+
+        <!-- Contact section -->
+        <section id="Contact" class="contact">
+            <h2>Kontak</h2>
+            <p>Jika Anda tertarik untuk bekerja sama atau memiliki pertanyaan, jangan ragu untuk menghubungi saya:</p>
+            <ul>
+                <li>Email: <a href="">alfino87@gmail.com</a></li>
+                <li>LinkedIn: <a href="">+62 0857-1234-5678</a></li>
+                <li>GitHub: <a href="https://github.com/AlVFino">AlFVino</a></li>
+            </ul>
+        </section>
+        <!-- end contact section -->
+    </div>
+</body>
+</html>

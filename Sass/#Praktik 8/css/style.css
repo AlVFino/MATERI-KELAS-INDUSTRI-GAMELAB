@@ -1,0 +1,30 @@
+.container {
+  width: 100%;
+}
+@media (min-width: 576px) {
+  .container {
+    font-size: 12px;
+  }
+}
+
+body {
+  background-color: black;
+}
+body p:nth-child(1) {
+  color: white;
+  font-size: 36px;
+  font-family: "Rubik Vinyl", serif;
+  font-weight: 600;
+}
+body p:nth-child(2) {
+  color: yellow;
+  font-size: 18px;
+}
+body p:nth-child(3) {
+  color: yellow;
+  font-size: 18px;
+}
+body span {
+  color: #fff;
+  font-size: 18px;
+}/*# sourceMappingURL=style.css.map */

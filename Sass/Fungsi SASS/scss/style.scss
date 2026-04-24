@@ -1,0 +1,48 @@
+// $unquoted: hello;
+// $quoted: quote($unquoted);
+
+// $string: "hello world";
+// $length: str-length($string);
+
+// $id1: unique-id();
+// $id2: unique-id();
+
+// body::before {
+//   content: $quoted; // Menampilkan "hello"
+// }
+
+// header::before {
+//   content: "String length is #{$length}"; // Menampilkan panjang string
+// }
+
+// footer::before {
+//   content: "Unique ID: #{$id1}"; // Menampilkan ID unik
+// }
+
+// $negative: -15;
+// $absolute: abs($negative); // Hasil: 15
+
+// $value: 4.3;
+// $rounded-up: ceil($value); // Hasil: 5
+
+// $percentage: percentage(0.75); // Hasil: 75%
+
+// $random: random(10); // Hasil: Angka acak antara 1-10
+
+// body {
+//   font-size: $absolute + px;
+//   margin: $rounded-up * 10px;
+//   width: $percentage;
+//   background-color: if(comparable(10px, 5px), blue, red);
+// }
+
+$firs-width :5px;
+$last-width : 5px ;
+
+@function atur-width($n){
+    @return $n * $firs-width + ($n - 1) * $last-width;
+}
+
+#set_width{
+    padding-left: atur-width(10);
+}

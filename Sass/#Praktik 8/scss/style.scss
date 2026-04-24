@@ -1,0 +1,76 @@
+$color : white;
+$bgColor : black;
+$fontSize: 18px;
+$fontJdl: 36px;
+$fontFamilyJdl: "Rubik Vinyl", serif;
+$fontHeightJdl : 600;
+
+// mixin
+@mixin fontStyle($fontFamily, $fontWeight) {
+    font-family: $fontFamily;
+    font-weight: $fontWeight;
+  }
+//   end
+  
+
+// maping pada breakpoints
+$breakpoints:(
+    small : 576px,
+    medium : 768px,
+    large : 992px,
+    xlarge : 1200px
+);
+
+// menggunakan nya
+.container {
+    width: 100%;
+    // all
+    // @each  $name, $value in $breakpoints{
+    //     @media (min-width: $value) {
+    //         width: $value;
+    //         font-size : map-get( $breakpoints, $name);
+    //     }
+    // }
+    // end all
+
+    // satu saja
+    @media (min-width: map-get($breakpoints, "small")) {
+       font-size: 12px;
+    }
+}
+
+// mapping
+$colors: (
+    "white": #fff,
+    "black": #000,
+    "yellow": #ff0
+);
+
+
+
+body{
+    background-color: $bgColor;
+
+    p:nth-child(1){
+     color: $color;
+     font-size: $fontJdl;
+    //  mixin
+     @include fontStyle($fontFamilyJdl, $fontHeightJdl )
+    //  end
+    }
+    p:nth-child(2){
+        $color : yellow !global;
+        color: $color;
+        font-size: $fontSize;
+    }
+    p:nth-child(3){
+        color: $color;
+        font-size: $fontSize;
+    }
+    span{
+        // mapping
+        color : map-get($colors, "white");
+        // end
+        font-size: $fontSize;
+    }
+}

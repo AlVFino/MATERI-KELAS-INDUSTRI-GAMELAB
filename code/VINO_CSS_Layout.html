@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penjualan baju</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            border: border-box;
+        }
+        .container{
+            padding: 20px;
+            margin: 0;
+            height: 100vh;
+            background-color: #FFFFFF;
+        }
+        .judul{
+            text-align: left;
+            color: #34495e;
+            border-radius: 2px;
+            border-bottom: 1px solid rgb(0, 0, 0);
+            box-shadow: 0px 1px 0px rgba(0, 0, 0, 0.671);
+            margin-bottom: 50px;
+        }
+        .pilih-baju{
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .baju{
+            background-color: #fff;
+            border: 1px solid #a3a3a3;
+            border-radius: 5px;
+            padding: 15px;
+            text-align: center;
+        }
+        .baju h4{
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #34495e;
+        }
+        .baju p{
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #7f8c8d;
+        }
+        .img{
+            width: 100%;
+            border: 3px solid rgb(255, 255, 255);
+            box-shadow: 0px 2px 2px  #5455589d;
+            border-radius: 5px;
+        }
+        .button{
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .button button {
+            border: none;
+            border-radius: 3px;
+            padding: 8px 12px;
+            font-size: 14px;
+            cursor: pointer;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        .detail{
+            background-color: #3498db ;
+        }
+        .beli{
+            background-color: #2ecc71;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="menu-baju">
+            <div class="judul">
+                <h1>Produk Kaos Distro</h1>
+            </div>
+        </div>
+
+            <div class="pilih-baju">
+                <div class="baju">
+                    <img src="https://down-id.img.susercontent.com/file/ff4ff54d7b4222546bf55bcd85e81660" alt="" class="img">
+                    <h4>Kaos Distro Premium</h4>
+                    <p>Rp. 120.000</p>
+                    <div class="button">
+                        <button class="detail">Detail</button>
+                        <button class="beli">Beli</button>
+                    </div>
+                </div>
+                <div class="baju">
+                    <img src="https://down-id.img.susercontent.com/file/ff4ff54d7b4222546bf55bcd85e81660" alt="" class="img">
+                    <h4>Kaos Polos Elegan</h4>
+                    <p>Rp. 90.000</p>
+                    <div class="button">
+                        <button class="detail">Detail</button>
+                        <button class="beli">Beli</button>
+                    </div>
+                </div>
+                <div class="baju">
+                    <img src="https://down-id.img.susercontent.com/file/ff4ff54d7b4222546bf55bcd85e81660" alt="" class="img">
+                    <h4>Kaos Casual</h4>
+                    <p>Rp. 80.000</p>
+                    <div class="button">
+                        <button class="detail">Detail</button>
+                        <button class="beli">Beli</button>
+                    </div>
+                </div>
+                <div class="baju">
+                    <img src="https://down-id.img.susercontent.com/file/ff4ff54d7b4222546bf55bcd85e81660" alt="" class="img">
+                    <h4>Kaos Streetwear</h4>
+                    <p>Rp. 150.000</p>
+                    <div class="button">
+                        <button class="detail">Detail</button>
+                        <button class="beli">Beli</button>
+                    </div>
+                </div>
+            </div>       
+    </div>
+</body>
+</html>

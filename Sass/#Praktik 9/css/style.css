@@ -1,0 +1,86 @@
+.fade-fast {
+  animation: fade-in 0.5s ease-in-out;
+}
+
+.fade-normal {
+  animation: fade-in 1s ease-in-out;
+}
+
+.fade-slow {
+  animation: fade-in 2s ease-in-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+body {
+  background-color: #f8f9fa;
+}
+
+#Semangat {
+  margin-top: 58px;
+}
+
+.card {
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ratio {
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  color: #f8f9fa;
+}
+footer h5 {
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+footer a {
+  color: white;
+}
+footer a:hover {
+  color: #eb8c95;
+}
+
+input,
+textarea {
+  border: 2px solid #dc3545;
+  padding: 15px;
+}
+input:focus,
+textarea:focus {
+  border-color: #e4606d;
+  outline: none;
+}
+
+button {
+  background-color: #dc3545;
+  border: none;
+  color: #f8f9fa;
+  padding: 15px 15px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #e4606d;
+}
+
+.text-dekrip p {
+  font-size: 1rem;
+  color: #343a40;
+}
+.text-dekrip h3 {
+  font-size: 1.5rem;
+  color: #dc3545;
+}/*# sourceMappingURL=style.css.map */

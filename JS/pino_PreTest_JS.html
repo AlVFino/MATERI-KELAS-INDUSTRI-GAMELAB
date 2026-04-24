@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interaktif</title>
+
+    <!-- Memuat jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Memuat Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* Styling halaman */
+        body { background-color: #f8f9fa; }
+
+        
+        .quiz-container { 
+            max-width: 500px; 
+            margin: auto; 
+            margin-top: 50px; 
+        }
+
+        .option-btn { 
+            width: 100%; 
+            margin: 5px 0; 
+        }
+
+
+        #feedback { 
+            font-weight: bold; 
+            margin-top: 10px; 
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Kontainer utama quiz -->
+<div class="container">
+    <div class="quiz-container card shadow p-4">
+        <h2 id="question" class="text-center">Loading...</h2>
+        <div id="options" class="mt-3"></div>
+        <p id="feedback" class="text-center"></p>
+    </div>
+</div>
+
+<script>
+    // ==================== Variabel ====================
+    var questions = [  
+        { question: "Apa ibukota Indonesia?", options: ["Jakarta", "Surabaya", "Bandung"], answer: "Jakarta" },
+        { question: "Berapakah hasil dari 5 + 3?", options: ["6", "8", "10"], answer: "8" },
+        { question: "Siapa penemu lampu pijar?", options: ["Newton", "Einstein", "Edison"], answer: "Edison" }
+    ];
+
+    var currentQuestion = 0; 
+    var score = 0;
+
+    // ==================== Fungsi Load Question ====================
+    function loadQuestion() {
+        if (currentQuestion < questions.length) {
+            var q = questions[currentQuestion]; // Ambil pertanyaan saat ini
+            
+          
+            $("#question").text(q.question);
+            $("#options").html("");
+            $("#feedback").hide();
+            q.options.forEach(function(option) {
+                $("#options").append('<button class="btn btn-outline-primary option-btn">' + option + '</button>');
+            });
+
+        } else {
+            // Jika semua pertanyaan selesai, tampilkan skor akhir
+            $(".quiz-container").html('<h2 class="text-center">Quiz Selesai!</h2><p class="text-center">Skor Akhir: <strong>' + score + '</strong></p>');
+        }
+    }
+
+    // ==================== Event jQuery ====================
+    $(document).ready(function() {
+        loadQuestion(); // Memuat pertanyaan pertama
+
+        // Event handler untuk menangani klik pada opsi jawaban
+        $("#options").on("click", ".option-btn", function() {
+            var selectedOption = $(this).text(); // Mengambil teks dari tombol yang diklik
+            var correctAnswer = questions[currentQuestion].answer; // Mengambil jawaban benar
+
+            // Blok kondisional untuk memeriksa jawaban
+            if (selectedOption === correctAnswer) {
+                $("#feedback").text("Benar! 🎉").css("color", "green").fadeIn(); // Menampilkan pesan benar
+                score++; // Menambah skor jika jawaban benar
+            } else {
+                $("#feedback").text("Salah! Jawaban yang benar: " + correctAnswer).css("color", "red").fadeIn(); // Menampilkan pesan salah
+            }
+
+            
+            setTimeout(function() {
+                currentQuestion++; 
+                loadQuestion(); 
+            }, 2000);
+        });
+    });
+</script>
+
+</body>
+</html>

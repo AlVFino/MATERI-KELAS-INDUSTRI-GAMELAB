@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container h1 {
+  font-family: "Roboto", sans-serif;
+  font-size: 33px;
+  font-weight: 500;
+}
+.container #menu1 .card img {
+  transition: transform 0.3s ease;
+}
+.container #menu1 .card img:hover {
+  transform: scale(1.03);
+}
+.container #menu1 .card .card-body .card-title {
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+}
+.container #menu1 .card .card-body .card-subtitle {
+  font-size: 16px;
+  font-family: "Open Sans", sans-serif;
+  color: #fd7e14;
+}
+.container #menu1 .card .card-body .card-text {
+  font-size: 18px;
+  font-family: "Lora", serif;
+}
+.container #menu1 .card .card-footer .btn {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+}
+.container #menu2 .card img {
+  transition: transform 0.3s ease;
+}
+.container #menu2 .card img:hover {
+  transform: scale(1.03);
+}
+.container #menu2 .card .card-body .card-title {
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+}
+.container #menu2 .card .card-body .card-subtitle {
+  font-size: 16px;
+  font-family: "Open Sans", sans-serif;
+  color: #fd7e14;
+}
+.container #menu2 .card .card-body .card-text {
+  font-size: 18px;
+  font-family: "Lora", serif;
+}
+.container #menu2 .card .card-footer .btn {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+}
+.container #menu3 .card img {
+  transition: transform 0.3s ease;
+}
+.container #menu3 .card img:hover {
+  transform: scale(1.03);
+}
+.container #menu3 .card .card-body .card-title {
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+}
+.container #menu3 .card .card-body .card-subtitle {
+  font-size: 16px;
+  font-family: "Open Sans", sans-serif;
+  color: #fd7e14;
+}
+.container #menu3 .card .card-body .card-text {
+  font-size: 18px;
+  font-family: "Lora", serif;
+}
+.container #menu3 .card .card-footer .btn {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+}
+.container #menu4 .card img {
+  transition: transform 0.3s ease;
+}
+.container #menu4 .card img:hover {
+  transform: scale(1.03);
+}
+.container #menu4 .card .card-body .card-title {
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+}
+.container #menu4 .card .card-body .card-subtitle {
+  font-size: 16px;
+  font-family: "Open Sans", sans-serif;
+  color: #fd7e14;
+}
+.container #menu4 .card .card-body .card-text {
+  font-size: 18px;
+  font-family: "Lora", serif;
+}
+.container #menu4 .card .card-footer .btn {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+}/*# sourceMappingURL=style.css.map */

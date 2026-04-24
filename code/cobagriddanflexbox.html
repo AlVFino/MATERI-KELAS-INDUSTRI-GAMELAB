@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     section{
+         padding: 80px 18%;
+     }   
+     .hero{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        grid-gap: 3rem;
+     }
+     .content{
+        flex: 0 0 calc(50% - 1.5rem);
+        padding: 20px;
+     }
+     .content h2{
+        font-size: 3rem;
+        margin-top: 5px;
+     }
+     .content p{
+        font-size: 1.1rem;
+        color: #5a7184;
+        line-height: 30px;
+        padding: 30px 0;
+     }
+     .hero-btn{
+        display: inline-block;
+        background: #645CAA;
+        font-size: 14px;
+        color: #fff;
+        line-height: 14px;
+        padding: 0 38px;
+        cursor: pointer;
+        text-transform: uppercase;
+        border-radius: 10px;
+        background-size: 200% auto;
+     }
+     .hero-image{
+        margin-top: 50px;
+        flex: 0 0 calc(50% - 11.5rem);
+        position: relative;
+        padding: 20px;
+     }
+     .hero-image img{
+        width: 100%;
+        height: 28rem;
+        object-fit: cover;
+     }
+     .title{
+        text-align: center;
+     }
+     .title h2{
+        font-size: 3rem;
+        line-height: 1.2;
+     }
+     .package-content{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, auto));
+        grid-gap: 2rem;
+        align-items: center;
+        margin-top: 5rem;
+     }
+     .thum{
+        position: relative;
+        transition: all .3s cubic-bezier(cubic-bezier(.445, .05, .55, .95));
+        will-change: filter;
+        cursor: pointer;
+     }
+     .thum img{
+        width: 100%;
+        height: auto;
+     }
+     .thum h3{
+        position: absolute;
+        font-size: 30px;
+        font-weight: 600;
+        color: #fff;
+        top: 36px;
+        right: 24px;
+     }
+     .stars i{
+        color: #645CAA;
+        font-size: 20px;
+     }
+     .location h4{
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 8px;
+     }
+     .location p{
+        font-size: 15px;
+        color: #5a7184;
+     }
+     .thum:hover{
+         filter: brightness(100%) hue-rotate(10deg);
+         transform: scale(1.04);
+     }
+     .newsletter{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        grid-gap: 3rem;
+     }
+     .news-text h4{
+         font-size: 3rem;
+         margin-bottom: 5px;
+     }
+     .news-text p{
+         font-size: 1.1rem;
+         color: #5a7184;
+         line-height: 30px;
+     }
+     .newsletter form{
+         max-width: 100%;
+         width: 450px;
+         position: relative;
+     }
+     .newsletter form input:first-child{
+         display: inline-block;
+         width: 100%;
+         padding: 20px 150px 20px 30px;
+         box-shadow: 5px 10px 30px rgba(85 85 85 / 20%);
+         border: none;
+         outline: none;
+         border-radius: 15px;
+     }
+     .news-text form input:last-child{
+         display: inline-block;
+         position: absolute;
+         outline: none;
+         border: none;
+         padding:  14px 30px;
+         border-radius: 15px;
+         color: #fff;
+         top: 6px;
+         right: 6px;
+         cursor: pointer;
+     }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="content">
+            <h2>Judulku</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid error magni tenetur labore reiciendis magnam numquam autem culpa, illum eaque et porro? Iure, esse corrupti!</p>
+            <a href="#" class="hero-btn">Let's go now</a>
+            <div class="hero-image">
+                <img src="#" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="package" id="package">
+        <div class="title">
+            <h2>Our Upcoming <br>Paket Tour dan Travel</h2>
+        </div>
+
+        <div class="package-content">
+            <div class="box">
+                <div class="thum">
+                    <img src="#" alt="">
+                </div>
+                <div class="des_content">
+                    <div class="location">
+                        <h2>Bali</h2>]
+                        <p>1.200.00 - 1.500.00</p>
+                    </div>
+                    <div class="stars">
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="thum">
+                    <img src="#" alt="">
+                </div>
+
+                <div class="dest-content">
+                    <div class="location">
+                        <h4>Jawa Timur</h4>
+                        <p>896.000 - 999.000</p>
+                    </div>
+                    <div class="stars">
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                        <a href=""><i class="bx bxs-star"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="newsletter">
+        <div class="news-text">
+            <h2>dapatkan berita terbaru kami</h2>
+            <p>daftarkan segera alamat email anda untuk menerima inspirasi perjalanan tak terlupakan <br> Dari Your Arunika Tour & Travel</p>
+        </div>
+
+        <div class="send">
+            <form action="">
+                <input type="email" placeholder="Write Your Email" required>
+                <input type="submit" value="submit">
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>jQuery DOM</title>
+  <style>
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 40px;
+      background-color: #222831;
+      color: #DFD0B8;            
+    }
+ 
+    .container {
+      background-color: #393E46; 
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 650px;
+      margin: auto;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+ 
+    p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+
+ 
+    .highlight {
+      background-color: #DFD0B8;
+      color: #222831;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+
+ 
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #948979;
+      border-radius: 6px;
+      background-color: #222831;
+      color: #DFD0B8;
+    }
+
+ 
+    button {
+      margin: 5px 5px 10px 0;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #DFD0B8;
+      color: #222831;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+ 
+    button:hover {
+      background-color: #948979;
+      color: #DFD0B8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <p id="example">Ini adalah paragraf.</p>
+
+    <input type="text" id="inputField" title="judulContoh" placeholder="Tulis sesuatu..." />
+
+    <div>
+      <button id="addClassBtn">Tambahkan Kelas</button>
+      <button id="removeClassBtn">Hapus Kelas</button>
+      <button id="hasClassBtn">Cek Kelas</button>
+    </div>
+
+    <div>
+      <button id="attrBtn">Atur Atribut</button>
+      <button id="removeAttrBtn">Hapus Atribut</button>
+    </div>
+
+    <div>
+      <button id="htmlBtn">Ubah HTML</button>
+      <button id="textBtn">Ubah Teks</button>
+      <button id="appendBtn">Tambahkan Konten</button>
+    </div>
+
+    <div>
+      <button id="removeBtn">Hapus Elemen</button>
+    </div>
+  </div>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- link js -->
+   <script src="kuis09.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+$greenColor : #E8F5E9;
+$redColor : #D32F2F;
+$redColorLighten: lighten($redColor, 10%);
+$whiteColor : #FFFFFFFF;
+$colorText : #333;
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: $greenColor;
+    font-family: 'Arial', sans-serif;
+    color: $colorText;
+}
+
+// css Home page
+.home{
+    
+    h1 {
+        color: $redColor;
+        text-align: center;
+        margin-top: 20px;
+    }
+    
+    p {
+        color: $colorText;
+        text-align: center;
+        font-size: 16px;
+        margin: 10px 20px;
+    }
+
+}
+// end css home page
+
+
+// css section menu
+.menu {
+
+    h1{
+        color: $redColor;
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .card {
+        background-color: $whiteColor;
+        border: 1px solid  $redColorLighten;
+        border-radius: 8px;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    
+        &:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-body {
+            padding: 15px;
+        
+            .card-title {
+                color: $redColor;
+                font-size: 18px;
+                font-weight: bold;
+                margin-bottom: 10px;
+            }
+        
+            .card-text {
+                font-size: 14px;
+                line-height: 1.5;
+                color: $colorText;
+            }
+
+        }
+
+    }
+
+}
+// end css section menu
+
+
+
+
+
+
+
