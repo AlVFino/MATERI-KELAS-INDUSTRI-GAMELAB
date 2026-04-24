@@ -74,7 +74,7 @@
         showTyping();
         
         return $.ajax({
-          url: 'https://api.groq.com/openai/v1/chat/completions',
+          url: '', //isi dengan url chatbot grock
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
