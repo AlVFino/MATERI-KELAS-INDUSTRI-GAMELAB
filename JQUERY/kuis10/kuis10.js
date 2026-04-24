@@ -1,6 +1,6 @@
 // File: kuis10.js
     $(document).ready(function() {
-      const API_KEY = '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'; // Ganti dengan key Groq Anda
+      const API_KEY = ''; // Isi dengan key Groq Anda
       
       // Toggle sidebar on mobile
         $('.sidebar-toggle').click(function () {
